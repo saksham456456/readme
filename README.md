@@ -1,116 +1,103 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/saksham456456/self-website/Main-Portfolio/cognito_page.png" alt="Profile Banner" width="100%" style="border-radius: 10px;" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:0a2910&height=175&section=header&text=SAKSHAM+MOGHA&fontSize=46&fontColor=00ff41&fontAlignY=42&desc=//+it's+always+me+vs+me&descSize=16&descAlignY=63&descColor=00d4aa&animation=twinkling" width="100%"/>
+
+<br/>
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=16&pause=1000&color=00FF41&center=true&vCenter=true&width=620&lines=%24+whoami+%E2%86%92+indie+dev+%2F+AI+builder;%24+status+%E2%86%92+perpetually+in+build+mode;%24+stack+%E2%86%92+TypeScript+%C2%B7+React+%C2%B7+Flutter+%C2%B7+Python;%24+specialty+%E2%86%92+AI+products+that+actually+ship;%24+origin+%E2%86%92+Faridabad%2C+India)](https://git.io/typing-svg)
+
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=saksham456456&color=00ff41&style=flat-square&label=PROFILE+VIEWS)
+
 </div>
 
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1000&color=2F80ED&center=true&vCenter=true&width=500&height=50&lines=Hi+there!+I'm+Saksham+%F0%9F%91%8B;App+Developer+%7C+AI+Engineer;Full-Stack+Builder" alt="Typing SVG" />
-</h1>
+---
+
+```bash
+$ cat ./dossier.txt
+```
+
+```
+╔══════════════════════════════════════════════════════════════════╗
+║  SUBJECT  : Saksham Mogha                                       ║
+║  ALIAS    : saksham456456                                       ║
+║  ORIGIN   : Faridabad, India                                    ║
+║  ROLE     : Independent developer · AI builder                  ║
+║  MISSION  : Ship AI products that people actually use           ║
+║  DOCTRINE : Design-first. Build fast. it's always me vs me.     ║
+╚══════════════════════════════════════════════════════════════════╝
+```
+
+---
+
+```bash
+$ ls ./shipped --sort=impact
+```
+
+| `#` | Project | What it does |
+|-----|---------|--------------|
+| `01` | **[Saksham-AI](https://github.com/saksham456456/Saksham-AI)** | On-device LLM in the browser — WebLLM + WebGPU, zero server, zero API cost |
+| `02` | **[Cognito-AI](https://github.com/saksham456456/Cognito-AI)** | Multi-mode personal AI assistant — chat, voice, and a coding persona |
+| `03` | **[warzone-intelligence](https://github.com/saksham456456/warzone-intelligence)** | Live 3D conflict globe — web search + LLM pipeline → real-time map overlays |
+| `04` | **[Slate-Mind](https://github.com/saksham456456/Slate-Mind)** | AI animated chalk-blackboard lesson engine with canvas rendering |
+| `05` | **[Phokat-To-Focus](https://github.com/saksham456456/Phokat-To-Focus)** | Flutter AI study companion — 9 modules, AI coach, cross-device Firebase sync |
+| `06` | **[Fraud-GPT](https://github.com/saksham456456/Fraud-GPT)** | Scam & phishing analyzer — schema-enforced AI scoring and tactics breakdown |
+
+---
+
+```bash
+$ cat stack.json | jq '.tools[]'
+```
 
 <div align="center">
-  <i>Independent app developer, AI engineer, and builder of full‑stack, deployable projects spanning web, mobile, and on‑device ML. It's always me vs me.</i>
+
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,python,flutter,kotlin,threejs,firebase,vercel&theme=dark&perline=10"/>
+
 </div>
 
-<br/>
+---
+
+```bash
+$ git log --all --stat
+```
 
 <div align="center">
-  <a href="https://github.com/saksham456456">
-    <img src="https://img.shields.io/github/followers/saksham456456?label=Followers&style=for-the-badge&color=2F80ED&logo=github" alt="GitHub followers" />
-  </a>
-  <a href="https://github.com/saksham456456?tab=repositories">
-    <img src="https://img.shields.io/badge/Public_Repos-40%2B-blue?style=for-the-badge&logo=git&logoColor=white" alt="Repos" />
-  </a>
-  <a href="https://self-website-c2kb.onrender.com">
-    <img src="https://img.shields.io/badge/Portfolio-Website-cyan?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" />
-  </a>
+
+<img height="175em" src="https://github-readme-stats.vercel.app/api?username=saksham456456&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00ff41&icon_color=00d4aa&text_color=c9d1d9&include_all_commits=true&count_private=true"/>
+&nbsp;&nbsp;
+<img height="175em" src="https://streak-stats.demolab.com?user=saksham456456&hide_border=true&background=0d1117&stroke=00ff41&ring=00d4aa&fire=00ff41&currStreakLabel=00d4aa&sideLabels=c9d1d9&dates=c9d1d9&currStreakNum=00ff41&sideNums=00ff41"/>
+
 </div>
 
-<hr/>
-
-## 👨‍💻 About Me
-
-- 💡 I build product-quality apps (mobile and web), integrate generative AI responsibly, and iterate when architecture needs improving.
-- 🚀 **Cross-stack:** TypeScript/React/Next.js, Kotlin (Android), Flutter (Dart), Python
-- 🧠 **ML:** On-device inference (WebLLM/WebGPU), cloud LLMs (Gemini, OpenAI)
-- 📈 **Active since:** Sept 2025 with 40+ public repositories
-
-<br/>
-
-## 🛠️ Tech Stack
-
-### Languages & Frameworks
-
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kotlin-0095D5?style=flat-square&logo=kotlin&logoColor=white" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
-</p>
-
-### AI & Machine Learning
-
-<p>
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=google&logoColor=white" />
-  <img src="https://img.shields.io/badge/WebLLM-FF6F00?style=flat-square&logo=webassembly&logoColor=white" />
-  <img src="https://img.shields.io/badge/WebGPU-4285F4?style=flat-square&logo=googlechrome&logoColor=white" />
-</p>
-
-### Backend & Cloud
-
-<p>
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=white" />
-  <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
-</p>
-
-<br/>
-
-## 📊 GitHub Stats
-
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=saksham456456&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=saksham456456&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" width="48%" />
-</div>
-<br/>
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saksham456456&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" width="50%" />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=saksham456456&bg_color=0d1117&color=00ff41&line=00d4aa&point=ffffff&area=true&area_color=00ff4115&hide_border=true"/>
+
 </div>
 
-<br/>
+---
 
-## 🌟 Featured Projects
-
-| Project                                                                              | Description                                                                                                                                     | Tech Stack                                   |
-| ------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------- |
-| 🤖 **[Cognito-AI](https://github.com/saksham456456/Cognito-AI)**                     | Multi-mode personal AI assistant with chat, coding persona, and live voice. Durable offline-friendly conversations via client-side persistence. | `React`, `TypeScript`, `Gemini`, `IndexedDB` |
-| 🌐 **[Saksham-AI](https://github.com/saksham456456/Saksham-AI)**                     | On-device browser LLM. Runs a quantized model locally—no API keys or server costs.                                                              | `Next.js`, `WebLLM`, `WebGPU`, `Zustand`     |
-| 📚 **[Phokat-To-Focus](https://github.com/saksham456456/Phokat-To-Focus)**           | AI study companion featuring 9 modules, an AI Coach, and cross-device sync.                                                                     | `Flutter`, `Firebase`, `Gemini`              |
-| 🌍 **[warzone-intelligence](https://github.com/saksham456456/warzone-intelligence)** | Live AI 3D conflict globe. Web-search + LLM pipeline structuring current events into map overlays.                                              | `Globe.gl`, `Node.js`, `OpenAI`              |
-| 🛡️ **[Fraud-GPT](https://github.com/saksham456456/Fraud-GPT)**                       | Scam & phishing analyzer using schema-enforced AI outputs for scoring and tactics explanation.                                                  | `React`, `TypeScript`, `Gemini`              |
-| 📝 **[Bulletin-Board](https://github.com/saksham456456/Bulletin-Board)**             | CMS for SAKSHAM.DEV announcements with a draft/publish workflow and Basic Auth middleware.                                                      | `Next.js`, `Supabase`, `Postgres`            |
-| 📱 **[Excuse-Generator](https://github.com/saksham456456/Excuse-Generator)**         | Product-quality offline Android app using a build-time Python script for generating bundled content.                                            | `Kotlin`, `Room`, `Coroutines`               |
-
-<br/>
-
-## 📫 Let's Connect
+```bash
+$ cat ./links.sh && source it
+```
 
 <div align="center">
-  <a href="https://github.com/saksham456456">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://self-website-c2kb.onrender.com">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio" />
-  </a>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-%230d1117.svg?style=for-the-badge&logo=firefox&logoColor=00ff41)](https://saksham-mogha.vercel.app)
+&nbsp;
+[![Twitter / X](https://img.shields.io/badge/Twitter-%230d1117.svg?style=for-the-badge&logo=x&logoColor=00ff41)](https://x.com/SAKSHAM_456456)
+&nbsp;
+[![Instagram](https://img.shields.io/badge/Instagram-%230d1117.svg?style=for-the-badge&logo=instagram&logoColor=00ff41)](https://www.instagram.com/saksham_456456)
+
 </div>
 
 ---
 
 <div align="center">
-  <i>This README is updated automatically every day via GitHub Actions to keep featured links and live demos current.</i>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a2910,100:0d1117&height=120&section=footer" width="100%"/>
+
+`// made in india · shipped everywhere`
+
 </div>
