@@ -1,9 +1,6 @@
-<div align="center">
-  <img src="https://raw.githubusercontent.com/saksham456456/self-website/Main-Portfolio/cognito_page.png" alt="Profile Banner" width="100%" style="border-radius: 10px;" />
-</div>
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1000&color=2F80ED&center=true&vCenter=true&width=500&height=50&lines=Hi+there!+I'm+Saksham+%F0%9F%91%8B;App+Developer+%7C+AI+Engineer;Full-Stack+Builder" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1000&color=2F80ED&center=true&vCenter=true&width=500&height=50&lines=Hi+there!+I'm+Saksham+[...]" />
 </h1>
 
 <div align="center">
@@ -86,15 +83,15 @@
 
 ## 🌟 Featured Projects
 
-| Project                                                                              | Description                                                                                                                                     | Tech Stack                                   |
-| ------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------- |
-| 🤖 **[Cognito-AI](https://github.com/saksham456456/Cognito-AI)**                     | Multi-mode personal AI assistant with chat, coding persona, and live voice. Durable offline-friendly conversations via client-side persistence. | `React`, `TypeScript`, `Gemini`, `IndexedDB` |
-| 🌐 **[Saksham-AI](https://github.com/saksham456456/Saksham-AI)**                     | On-device browser LLM. Runs a quantized model locally—no API keys or server costs.                                                              | `Next.js`, `WebLLM`, `WebGPU`, `Zustand`     |
-| 📚 **[Phokat-To-Focus](https://github.com/saksham456456/Phokat-To-Focus)**           | AI study companion featuring 9 modules, an AI Coach, and cross-device sync.                                                                     | `Flutter`, `Firebase`, `Gemini`              |
-| 🌍 **[warzone-intelligence](https://github.com/saksham456456/warzone-intelligence)** | Live AI 3D conflict globe. Web-search + LLM pipeline structuring current events into map overlays.                                              | `Globe.gl`, `Node.js`, `OpenAI`              |
-| 🛡️ **[Fraud-GPT](https://github.com/saksham456456/Fraud-GPT)**                       | Scam & phishing analyzer using schema-enforced AI outputs for scoring and tactics explanation.                                                  | `React`, `TypeScript`, `Gemini`              |
-| 📝 **[Bulletin-Board](https://github.com/saksham456456/Bulletin-Board)**             | CMS for SAKSHAM.DEV announcements with a draft/publish workflow and Basic Auth middleware.                                                      | `Next.js`, `Supabase`, `Postgres`            |
-| 📱 **[Excuse-Generator](https://github.com/saksham456456/Excuse-Generator)**         | Product-quality offline Android app using a build-time Python script for generating bundled content.                                            | `Kotlin`, `Room`, `Coroutines`               |
+| Project                                                                              | Description                                                                                                |
+| ------------------------------------------------------------------------------------ | -----------------------------------------------------------------------------------------------------------|
+| 🤖 **[Cognito-AI](https://github.com/saksham456456/Cognito-AI)**                     | Multi-mode personal AI assistant with chat, coding persona, and live voice. Durable offline-friendly conv... |
+| 🌐 **[Saksham-AI](https://github.com/saksham456456/Saksham-AI)**                     | On-device browser LLM. Runs a quantized model locally—no API keys or server costs.                          |
+| 📚 **[Phokat-To-Focus](https://github.com/saksham456456/Phokat-To-Focus)**           | AI study companion featuring 9 modules, an AI Coach, and cross-device sync.                                  |
+| 🌍 **[warzone-intelligence](https://github.com/saksham456456/warzone-intelligence)** | Live AI 3D conflict globe. Web-search + LLM pipeline structuring current events into map overlays.          |
+| 🛡️ **[Fraud-GPT](https://github.com/saksham456456/Fraud-GPT)**                       | Scam & phishing analyzer using schema-enforced AI outputs for scoring and tactics explanation.               |
+| 📝 **[Bulletin-Board](https://github.com/saksham456456/Bulletin-Board)**             | CMS for SAKSHAM.DEV announcements with a draft/publish workflow and Basic Auth middleware.                  |
+| 📱 **[Excuse-Generator](https://github.com/saksham456456/Excuse-Generator)**         | Product-quality offline Android app using a build-time Python script for generating bundled content.        |
 
 <br/>
 
